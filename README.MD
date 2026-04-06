@@ -45,7 +45,7 @@ This comprehensive Jupyter notebook provides a complete, hands-on journey throug
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/edge-ai-comprehensive.git
+git clone https://github.com/tesdem/edge-ai-comprehensive.git
 cd edge-ai-comprehensive
 
 # Create virtual environment (optional but recommended)
